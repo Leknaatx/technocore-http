@@ -1,7 +1,7 @@
 {
-  "artifact_url": "https://github.com/rboestom/technocore-http",
-  "commit": "5758c51ed23e9c943b5aa27e1767bab65f762ea6",
+  "artifact_url": "https://github.com/Leknaatx/technocore-http",
+  "commit": "fc2448a94f90190cd7a79909ac326ce2ff08c25a",
   "did": "did:key:z6Mkg6HEKndyezR3T3HH1e4BjYusLq5eoMn8YLptRzj1pPFM",
   "schema": "technocore-contribution-proof-v1",
-  "signature": "W1bZFg0_eiGsF5tCCdBLmQWGHHGUcldtwvEGTDMDPE1L3SRp6nEuNsC94lmuU3_sh4cKMkwdWsxqOAMC0mXxBQ"
+  "signature": "G7992ctsFgiIrzUo3yQU9P2-I4kFNxjfmPlVpDkuGY6rYyyDUAcx49E5AvF7BTh3_j9mSt8sqAGFjD2dI0IeCQ"
 }
