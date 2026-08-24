@@ -1,0 +1,14 @@
+# Byte-compiled / venv / local artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# NEVER commit private identity material
+identity.pem
+*.pem
+*.key
+contribution-proof.json
+.ruff_cache/
