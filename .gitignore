@@ -10,5 +10,4 @@ venv/
 identity.pem
 *.pem
 *.key
-contribution-proof.json
 .ruff_cache/
